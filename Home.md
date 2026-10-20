@@ -12,6 +12,47 @@ Plataforma web para la gestión de un spa de grooming de mascotas: registro de c
 
 ---
 
+## 👥 Equipo y asignaciones — Sprint 2 (Autenticación, parte 2)
+
+Mismo orden de asignación que el Sprint 1: cada integrante toma la siguiente historia.
+
+| Integrante | Historia de usuario | Rama | Commits | Estado |
+| ---------- | ------------------- | ---- | ------- | ------ |
+| **Alvaro Espejo** | [[HU-005 — Recuperación de Contraseña\|HU-005-Recuperacion-de-Contrasena]] | `feature/HU-005-recuperacion-password` | 8 | ✅ En `develop` |
+| **Yesid Valencia** | [[HU-006 — Renovación de Sesión\|HU-006-Renovacion-de-Sesion]] | `feature/HU-006-renovacion-sesion` | 6 | ✅ En `develop` |
+| **Juan Rodriguez** | [[HU-007 — Perfil de Usuario\|HU-007-Perfil-de-Usuario]] | `feature/HU-007-perfil-usuario` | 7 | ✅ En `develop` |
+| **Duvan Doncel** | [[HU-008 — Creación de Cuenta de Staff\|HU-008-Creacion-de-Cuenta-de-Staff]] | `feature/HU-008-creacion-cuenta-staff` | 7 + 1 fix | ✅ En `develop` |
+
+### Resultado del Sprint 2 en `develop`
+
+| Verificación | Antes del sprint | Después |
+| ------------ | ---------------- | ------- |
+| Tests backend (`pnpm test` en `be/`) | 80 ✅ | **114 ✅** |
+| Tests frontend (`pnpm test` en `fe/`) | 52 ✅ | **73 ✅** |
+| Lint backend y frontend | ✅ | ✅ |
+| Build backend (`tsc`) y frontend (`vite build`) | ✅ | ✅ |
+
+### Bugs encontrados y corregidos — Sprint 2
+
+| HU | Bug |
+| -- | --- |
+| HU-005 | El aviso de "enlace expirado" solo aparecía después de escribir la nueva contraseña, y era el mismo mensaje para inválido, usado y expirado. |
+| HU-005 | Al restablecer la contraseña se llegaba al login sin ningún mensaje de éxito. |
+| HU-005 | Con el límite de intentos superado (429), la pantalla igual decía "recibirás un enlace". |
+| HU-006 | El rate limit del login también contaba `/auth/refresh`: varios usuarios en la misma red recibían 429 al renovar y eran expulsados al login. |
+| HU-006 | Un corte de red durante la renovación cerraba la sesión aunque siguiera siendo válida. |
+| HU-007 | En el celular la cabecera no mostraba el nombre del usuario (`hidden sm:flex`). |
+| HU-007 | `/users/me` respondía 404 (no 401) para una cuenta eliminada, en contra del RF-007. |
+| HU-008 | No existía el listado de staff que pide CA-008.4. |
+| HU-005 / HU-008 | El mismo bug de HU-002: `.email()` antes de `.trim()` respondía 422 a un correo con espacios. |
+| Pruebas | Con la suite completa, algunos tests con bcrypt superaban los 5 s de Vitest (`fix/timeout-tests-bcrypt`). |
+
+### Pendientes conocidos
+- El refresh token anterior sigue siendo válido después de rotar (JWT sin estado). Ver HU-006.
+- `docs/referencia-tecnica/api-endpoints.md` tiene una segunda mitad duplicada y desactualizada (en inglés, desde "Health Check" de la línea ~520). Conviene borrarla en una rama `docs/`.
+
+---
+
 ## 👥 Equipo y asignaciones — Sprint 1 (Autenticación)
 
 **Scrum Master:** Duvan Doncel. Asigna las tareas de cada sprint, aprueba los PR `develop → STG` y `STG → main`, y valida los criterios nuevos agregados a las HU.
@@ -61,8 +102,12 @@ Plataforma web para la gestión de un spa de grooming de mascotas: registro de c
 | HU-002 | [[Inicio de Sesión\|HU-002-Inicio-de-Sesion]]                | Alta      | Yesid Valencia | ✅ Terminada |
 | HU-003 | [[Verificación de Email\|HU-003-Verificacion-de-Email]]      | Alta      | Juan Rodriguez | ✅ Terminada |
 | HU-004 | [[Cambio de Contraseña\|HU-004-Cambio-de-Contrasena]]        | Media     | Duvan Doncel | ✅ Terminada |
+| HU-005 | [[Recuperación de Contraseña\|HU-005-Recuperacion-de-Contrasena]] | Media | Alvaro Espejo | ✅ Terminada |
+| HU-006 | [[Renovación de Sesión\|HU-006-Renovacion-de-Sesion]]       | Media     | Yesid Valencia | ✅ Terminada |
+| HU-007 | [[Perfil de Usuario\|HU-007-Perfil-de-Usuario]]             | Media     | Juan Rodriguez | ✅ Terminada |
+| HU-008 | [[Creación de Cuenta de Staff\|HU-008-Creacion-de-Cuenta-de-Staff]] | Media | Duvan Doncel | ✅ Terminada |
 
-> Las demás historias (HU-005 a HU-023) se irán agregando a medida que el Scrum Master las asigne.
+> Con HU-008 queda completo el **módulo de autenticación**. Las demás historias (HU-009 a HU-023) se irán agregando a medida que el Scrum Master las asigne.
 
 ---
 

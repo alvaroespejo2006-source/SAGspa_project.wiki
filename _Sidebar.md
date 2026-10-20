@@ -10,3 +10,10 @@
 - [[HU-002 Inicio de Sesión|HU-002-Inicio-de-Sesion]] · Yesid
 - [[HU-003 Verificación de Email|HU-003-Verificacion-de-Email]] · Juan
 - [[HU-004 Cambio de Contraseña|HU-004-Cambio-de-Contrasena]] · Duvan
+
+**Sprint 2 — Autenticación (parte 2)**
+
+- [[HU-005 Recuperación de Contraseña|HU-005-Recuperacion-de-Contrasena]] · Alvaro
+- [[HU-006 Renovación de Sesión|HU-006-Renovacion-de-Sesion]] · Yesid
+- [[HU-007 Perfil de Usuario|HU-007-Perfil-de-Usuario]] · Juan
+- [[HU-008 Creación de Cuenta de Staff|HU-008-Creacion-de-Cuenta-de-Staff]] · Duvan
