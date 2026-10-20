@@ -24,3 +24,10 @@
 - [[HU-010 Reportar Síntoma Leve|HU-010-Reportar-Sintoma-Leve]] · Yesid
 - [[HU-011 Emergencia|HU-011-Emergencia-Veterinarias-Cercanas]] · Juan
 - [[HU-012 Registro de Mascota|HU-012-Registro-de-Mascota]] · Duvan
+
+**Sprint 4 — Catálogos y tienda**
+
+- [[HU-013 Listado de Mascotas|HU-013-Listado-de-Mascotas]] · Alvaro
+- [[HU-014 Catálogo de Servicios|HU-014-Catalogo-de-Servicios]] · Yesid
+- [[HU-015 Catálogo de Productos|HU-015-Catalogo-de-Productos]] · Juan
+- [[HU-016 Carrito y Pedido|HU-016-Carrito-y-Pedido]] · Duvan

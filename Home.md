@@ -12,6 +12,43 @@ Plataforma web para la gestión de un spa de grooming de mascotas: registro de c
 
 ---
 
+## 👥 Equipo y asignaciones — Sprint 4 (Catálogos y tienda)
+
+Mismo orden de asignación. En este sprint cada HU se integró a `develop` **apenas terminó** y la siguiente rama salió de ahí, porque HU-015 y HU-016 tocan la misma pantalla de la tienda. Así no hubo conflictos.
+
+| Integrante | Historia de usuario | Rama | Commits | Estado |
+| ---------- | ------------------- | ---- | ------- | ------ |
+| **Alvaro Espejo** | [[HU-013 — Listado de Mascotas\|HU-013-Listado-de-Mascotas]] | `feature/HU-013-listado-mascotas` | 5 | ✅ En `develop` |
+| **Yesid Valencia** | [[HU-014 — Catálogo de Servicios\|HU-014-Catalogo-de-Servicios]] | `feature/HU-014-catalogo-servicios` | 6 | ✅ En `develop` |
+| **Juan Rodriguez** | [[HU-015 — Catálogo de Productos\|HU-015-Catalogo-de-Productos]] | `feature/HU-015-catalogo-productos` | 7 | ✅ En `develop` |
+| **Duvan Doncel** | [[HU-016 — Carrito y Pedido\|HU-016-Carrito-y-Pedido]] | `feature/HU-016-carrito-pedido` | 5 + 2 de estilo | ✅ En `develop` |
+
+### Resultado del Sprint 4 en `develop`
+
+| Verificación | Antes del sprint | Después |
+| ------------ | ---------------- | ------- |
+| Tests backend (`pnpm test` en `be/`) | 150 ✅ | **186 ✅** |
+| Tests frontend (`pnpm test` en `fe/`) | 98 ✅ | **113 ✅** |
+| Lint backend y frontend | ✅ | ✅ |
+| Build backend (`tsc`) y frontend (`vite build`) | ✅ | ✅ |
+
+### Bugs encontrados y corregidos — Sprint 4
+
+| HU | Bug |
+| -- | --- |
+| HU-016 | **Con compras simultáneas el stock quedaba negativo:** 5 pedidos por 1 unidad → los 5 confirmados y stock −4. |
+| HU-013 | Un id mal formado en la URL (`/services/abc`) respondía **500** en 8 módulos. |
+| HU-014 | La pantalla del staff **no permitía editar** un servicio (ni su precio). |
+| HU-015 | La pantalla del staff **no permitía editar** precio ni stock de un producto. |
+| HU-015 | La tienda no mostraba la categoría y decía "Sin stock" en vez de "Agotado". |
+| HU-016 | No había un carrito visible ni botón "Agregar al carrito"; los mensajes de stock mostraban el UUID del producto. |
+| HU-014 / HU-015 | Nombre de solo espacios aceptado; precio enorme → 500; mensajes en inglés al editar. |
+
+### 🧹 Arreglos de proceso
+- `fix/estilo-pruebas-sprint3`: las pruebas de HU-010 a HU-012 quedaron con comillas dobles porque `be/` no tenía `.prettierrc`. Se corrigieron y se agregó `be/.prettierrc`, igual al del frontend.
+
+---
+
 ## 👥 Equipo y asignaciones — Sprint 3 (Semáforo y mascotas)
 
 Mismo orden de asignación: cada integrante toma la siguiente historia.
@@ -151,7 +188,12 @@ Mismo orden de asignación que el Sprint 1: cada integrante toma la siguiente hi
 | HU-011 | [[Emergencia: Veterinarias Cercanas\|HU-011-Emergencia-Veterinarias-Cercanas]] | Media | Juan Rodriguez | ✅ Terminada |
 | HU-012 | [[Registro de Mascota\|HU-012-Registro-de-Mascota]]         | Alta      | Duvan Doncel | ✅ Terminada |
 
-> **Avance: 12 de 23 historias.** Faltan HU-013 a HU-023 (sprints 4, 5 y 6).
+| HU-013 | [[Listado de Mascotas\|HU-013-Listado-de-Mascotas]]         | Media     | Alvaro Espejo | ✅ Terminada |
+| HU-014 | [[Catálogo de Servicios\|HU-014-Catalogo-de-Servicios]]     | Alta      | Yesid Valencia | ✅ Terminada |
+| HU-015 | [[Catálogo de Productos\|HU-015-Catalogo-de-Productos]]     | Media     | Juan Rodriguez | ✅ Terminada |
+| HU-016 | [[Carrito y Pedido\|HU-016-Carrito-y-Pedido]]               | Media     | Duvan Doncel | ✅ Terminada |
+
+> **Avance: 16 de 23 historias.** Faltan HU-017 a HU-023 (sprints 5 y 6).
 
 ---
 

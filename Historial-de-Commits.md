@@ -1,8 +1,87 @@
 # 📜 Historial de Commits
 
+- [Sprint 4 — Catálogos y tienda (HU-013 a HU-016)](#️-sprint-4--catálogos-y-tienda)
 - [Sprint 3 — Semáforo y mascotas (HU-009 a HU-012)](#️-sprint-3--semáforo-y-mascotas)
 - [Sprint 2 — Autenticación, parte 2 (HU-005 a HU-008)](#️-sprint-2--autenticación-parte-2)
 - [Sprint 1 — Autenticación (HU-001 a HU-004)](#-historial-de-commits--sprint-1-autenticación)
+
+---
+
+# 🗓️ Sprint 4 — Catálogos y tienda
+
+Parte de `36a76ff` (cierre del Sprint 3). **Cambio de flujo:** cada HU se integró a `develop` apenas terminó y la siguiente rama salió del `develop` actualizado, porque HU-015 y HU-016 editan la misma pantalla (`ShopPage.tsx`). No hubo conflictos.
+
+## 🌳 Grafo
+
+```text
+*   d012efe Merge 'feature/HU-016-carrito-pedido'      ← Duvan Doncel (5)
+*   2051160 Merge 'feature/HU-015-catalogo-productos'  ← Juan Rodriguez (7)
+*   2f72493 Merge 'feature/HU-014-catalogo-servicios'  ← Yesid Valencia (6)
+*   dd458cd Merge 'feature/HU-013-listado-mascotas'    ← Alvaro Espejo (5)
+*   a68478a Merge 'fix/estilo-pruebas-sprint3'          ← Duvan Doncel (2)
+* 36a76ff Merge 'feature/HU-012-registro-mascota'      ← inicio del Sprint 4
+```
+
+## 🧹 Duvan Doncel — `fix/estilo-pruebas-sprint3`
+
+| Hash | Fecha | Mensaje |
+| ---- | ----- | ------- |
+| `446dc7c` | 2026-10-19 20:59 | style(be): comillas simples y ancho de 100 en las pruebas de HU-010 a HU-012 |
+| `b419dd4` | 2026-10-19 20:59 | chore(be): misma configuración de Prettier que el frontend |
+
+## 👤 Alvaro Espejo — HU-013 Listado de Mascotas
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `67f63b6` | 2026-10-19 20:55 | fix(be): un id mal formado en la URL responde 404 en vez de 500 (HU-013) | +53 −9 |
+| `3de35a7` | 2026-10-19 20:56 | feat(fe): sección "Mis mascotas" en el inicio del cliente (HU-013) | +32 |
+| `c53efe9` | 2026-10-19 21:01 | test(be): pruebas de aceptación del listado de mascotas y de ids mal formados (HU-013) | +81 |
+| `5871e82` | 2026-10-19 21:01 | test(fe): pruebas de "Mis mascotas" en el inicio del cliente (HU-013) | +48 |
+| `4460cbe` | 2026-10-19 21:01 | docs(HU-013): sección "Mis mascotas" (CA-013.3) e ids mal formados responden 404 | +11 −1 |
+
+## 👤 Yesid Valencia — HU-014 Catálogo de Servicios
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `f70b2ea` | 2026-10-19 21:02 | fix(be): validaciones del servicio en español, nombre sin espacios y topes de precio y duración (HU-014, CA-014.1) | +32 −9 |
+| `1f8af32` | 2026-10-19 21:02 | feat(be): al eliminar un servicio, la respuesta dice si se borró o se desactivó (HU-014, CA-014.3) | +10 −1 |
+| `cb61069` | 2026-10-19 21:04 | feat(fe): editar servicios (precio incluido), validaciones y confirmación al eliminar (HU-014, CA-014.2) | +132 −28 |
+| `211f104` | 2026-10-19 21:05 | test(be): pruebas de aceptación del catálogo de servicios (HU-014) | +167 |
+| `1556068` | 2026-10-19 21:06 | test(fe): pruebas de crear, editar y eliminar servicios desde el staff (HU-014) | +100 |
+| `27e2aa4` | 2026-10-19 21:06 | docs(HU-014): edición desde la pantalla, topes de precio y duración, y mensaje al eliminar | +11 −4 |
+
+## 👤 Juan Rodriguez — HU-015 Catálogo de Productos
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `9e00c24` | 2026-10-19 21:07 | fix(be): validaciones del producto en español, nombre sin espacios y topes de precio y stock (HU-015, CA-015.3) | +39 −11 |
+| `465109a` | 2026-10-19 21:07 | feat(be): al eliminar un producto, la respuesta dice si se borró o se desactivó (HU-015, CA-015.3) | +8 −1 |
+| `bb93b2e` | 2026-10-19 21:09 | feat(fe): editar productos (precio y stock), validaciones y confirmación al eliminar (HU-015, CA-015.3) | +138 −31 |
+| `a7e289c` | 2026-10-19 21:09 | fix(fe): la tienda muestra la categoría y marca "Agotado" los productos sin stock (HU-015, CA-015.1, CA-015.2) | +23 −5 |
+| `8b5e7a4` | 2026-10-19 21:11 | test(be): pruebas de aceptación del catálogo de productos (HU-015) | +143 |
+| `4755534` | 2026-10-19 21:11 | test(fe): pruebas del catálogo de productos en la tienda y en el staff (HU-015) | +108 |
+| `3a4819e` | 2026-10-19 21:12 | docs(HU-015): edición de precio y stock, "Agotado", topes y mensaje al eliminar | +14 −7 |
+
+## 👤 Duvan Doncel — HU-016 Carrito y Pedido
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `5db091e` | 2026-10-19 21:13 | fix(be): descontar el stock de forma atómica al confirmar un pedido y nombrar el producto agotado (HU-016, CA-016.4) | +49 −17 |
+| `f387c45` | 2026-10-19 21:14 | feat(fe): botón "Agregar al carrito", carrito con subtotales y aviso de producto agotado al confirmar (HU-016) | +168 −57 |
+| `239a641` | 2026-10-19 21:18 | test(be): pruebas de aceptación del carrito y el pedido, incluida la compra simultánea de la última unidad (HU-016) | +161 |
+| `5943850` | 2026-10-19 21:19 | test(fe): pruebas del carrito, la confirmación del pedido y "Mis pedidos" (HU-016) | +146 −1 |
+| `c0df5d6` | 2026-10-19 21:19 | docs(HU-016): descuento atómico del stock, mensajes de producto agotado, carrito con subtotales y topes | +15 −5 |
+
+## 📊 Resumen por tipo de commit — Sprint 4
+
+| Tipo | Cantidad | Uso |
+| ---- | -------- | --- |
+| `feat` | 6 | Funcionalidad nueva |
+| `fix` | 5 | Corrección de bugs |
+| `test` | 8 | Pruebas automáticas (4 backend + 4 frontend) |
+| `docs` | 4 | HU y RF |
+| `style` / `chore` | 2 | Formato y configuración de Prettier |
+| **Total** | **25** | + 6 merges |
 
 ---
 
