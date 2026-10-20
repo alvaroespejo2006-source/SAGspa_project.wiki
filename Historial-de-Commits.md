@@ -1,7 +1,109 @@
 # 📜 Historial de Commits
 
+- [Sprint 3 — Semáforo y mascotas (HU-009 a HU-012)](#️-sprint-3--semáforo-y-mascotas)
 - [Sprint 2 — Autenticación, parte 2 (HU-005 a HU-008)](#️-sprint-2--autenticación-parte-2)
 - [Sprint 1 — Autenticación (HU-001 a HU-004)](#-historial-de-commits--sprint-1-autenticación)
+
+---
+
+# 🗓️ Sprint 3 — Semáforo y mascotas
+
+Todos los commits parten de `f866831` (estado de `develop` al cerrar el Sprint 2). Una rama `feature/...` por HU y merge `--no-ff` a `develop`. **Sin conflictos al integrar.**
+
+## 🌳 Grafo
+
+```text
+*   36a76ff Merge 'feature/HU-012-registro-mascota' into develop
+|\
+| * aad6e0d docs(HU-012) …                      ← Duvan Doncel
+| * … (5 commits)
+* |   36786e1 Merge 'feature/HU-011-emergencia' into develop
+|\ \
+| * | f39a463 docs(HU-011) …                    ← Juan Rodriguez
+| * | … (6 commits)
+* |   9156afd Merge 'feature/HU-010-reporte-sintoma' into develop
+|\ \
+| * | e594c2b docs(HU-010) …                    ← Yesid Valencia
+| * | … (6 commits)
+* |   70b13aa Merge 'feature/HU-009-cita-grooming' into develop
+|\ \
+| * | ac8f402 docs(HU-009) …                    ← Alvaro Espejo
+| * | … (8 commits)
+|/ /
+* f866831 Merge 'fix/timeout-tests-bcrypt'  ← inicio del Sprint 3
+```
+
+## 👤 Alvaro Espejo — HU-009 Agendar Cita de Grooming
+
+Autor: `Alvaro Enrique <alvaroespejo2006@gmail.com>` · Rama: `feature/HU-009-cita-grooming`
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `c55d3c1` | 2026-10-19 20:00 | fix(fe): mostrar los mensajes de validación del backend en vez del JSON (HU-009) | +18 −1 |
+| `b308a27` | 2026-10-19 20:01 | fix(be): la fecha mínima de la cita se calcula con la hora de Colombia, no UTC (HU-009, CA-009.3) | +39 −6 |
+| `7ef4ed9` | 2026-10-19 20:02 | feat(be): "Mis citas" incluye el nombre de la mascota y del servicio (HU-009, CA-009.6) | +24 −4 |
+| `bcdd789` | 2026-10-19 20:05 | fix(fe): validaciones con los mensajes de la HU, fecha local, cita "pendiente" y aviso sin mascotas al agendar (HU-009) | +200 −126 |
+| `e9fb08f` | 2026-10-19 20:06 | fix(fe): un error al cargar las mascotas no se muestra como "no tienes mascotas" (HU-009, CA-009.2b) | +13 −1 |
+| `0c05b65` | 2026-10-19 20:08 | test(be): pruebas de aceptación de agendar cita de grooming (HU-009) | +171 |
+| `b5fb262` | 2026-10-19 20:11 | test(fe): pruebas del semáforo, de agendar cita y de los mensajes de validación (HU-009) | +251 |
+| `ac8f402` | 2026-10-19 20:11 | docs(HU-009): zona horaria del negocio, códigos 400 de fecha y hora, mensajes reales y "Mis citas" con nombres | +26 −9 |
+
+## 👤 Yesid Valencia — HU-010 Reportar Síntoma Leve
+
+Autor: `Yesid Valencia <ysvalenciarejercito@gmail.com>` · Rama: `feature/HU-010-reporte-sintoma`
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `a6e8db4` | 2026-10-19 20:12 | fix(be): el síntoma de solo espacios ya no pasa y mensajes de validación en español (HU-010, CA-010.2) | +22 −4 |
+| `74a6480` | 2026-10-19 20:14 | feat(be): "Mis reportes" incluye el nombre de la mascota (HU-010, CA-010.4) | +23 −5 |
+| `7e32d02` | 2026-10-19 20:15 | fix(fe): validar el reporte de síntoma, aviso sin mascotas y estado de la recomendación (HU-010) | +122 −59 |
+| `5191ee7` | 2026-10-19 20:18 | test(be): pruebas de aceptación del reporte de síntoma leve (HU-010) | +176 |
+| `3e5a476` | 2026-10-19 20:19 | test(fe): pruebas del reporte de síntoma leve y "Mis reportes" (HU-010) | +108 |
+| `e594c2b` | 2026-10-19 20:19 | docs(HU-010): reglas del síntoma y los días, mensajes reales y recomendación pendiente | +13 −5 |
+
+## 👤 Juan Rodriguez — HU-011 Emergencia: Veterinarias Cercanas
+
+Autor: `Juan Rodriguez <wikimrpikels@gmail.com>` · Rama: `feature/HU-011-emergencia`
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `f88281b` | 2026-10-19 20:20 | feat(be): tipo de cada número de emergencia y exigir clínica 24 h y línea de emergencias (HU-011, CA-011.3) | +58 −10 |
+| `46280b9` | 2026-10-19 20:22 | feat(fe): pantalla "Configurar emergencia" para el staff (HU-011, CA-011.4) | +264 −2 |
+| `b5fbe5e` | 2026-10-19 20:23 | fix(fe): la pantalla de emergencia funciona sin conexión y sin clave de mapas, con los números por tipo (HU-011, CA-011.1 a CA-011.3) | +78 −25 |
+| `2c55273` | 2026-10-19 20:25 | test(be): pruebas de aceptación de la información de emergencia (HU-011) | +140 |
+| `b2a94b6` | 2026-10-19 20:25 | test(fe): pruebas de la pantalla de emergencia y de su configuración (HU-011) | +124 |
+| `f39a463` | 2026-10-19 20:26 | docs(HU-011): tipos de número, pantalla de configuración, mapa sin clave y aviso para el despliegue | +36 −8 |
+
+## 👤 Duvan Doncel — HU-012 Registro de Mascota
+
+Autor: `Duvan-Doncel <valentinapaiba1227@gmail.com>` · Rama: `feature/HU-012-registro-mascota`
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `e5c86ac` | 2026-10-19 20:27 | fix(be): nombre de mascota de solo espacios, sexo macho/hembra y mensajes en español (HU-012, CA-012.1) | +37 −5 |
+| `40d6e6d` | 2026-10-19 20:28 | fix(fe): validar el formulario de mascota, sexo como lista y errores de carga del listado (HU-012) | +64 −12 |
+| `a56e276` | 2026-10-19 20:29 | test(be): pruebas de aceptación del registro de mascota (HU-012) | +171 |
+| `b8a9f18` | 2026-10-19 20:30 | test(fe): pruebas del registro de mascota desde el panel de staff (HU-012) | +125 |
+| `aad6e0d` | 2026-10-19 20:30 | docs(HU-012): nombre sin espacios, sexo macho/hembra, rango de edad y listado del cliente | +11 −4 |
+
+## 🔀 Merges a `develop` — Sprint 3
+
+| Hash | Rama |
+| ---- | ---- |
+| `70b13aa` | HU-009 |
+| `9156afd` | HU-010 |
+| `36786e1` | HU-011 |
+| `36a76ff` | HU-012 |
+
+## 📊 Resumen por tipo de commit — Sprint 3
+
+| Tipo | Cantidad | Uso |
+| ---- | -------- | --- |
+| `feat` | 4 | Funcionalidad nueva |
+| `fix` | 9 | Corrección de bugs |
+| `test` | 8 | Pruebas automáticas (4 backend + 4 frontend) |
+| `docs` | 4 | HU y RF |
+| **Total** | **25** | + 4 merges |
 
 ---
 

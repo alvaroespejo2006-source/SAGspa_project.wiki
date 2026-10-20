@@ -53,7 +53,7 @@ https://github.com/alvaroespejo2006-source/SAGspa_project
 
 | Rama | Estado actual |
 | ---- | ------------- |
-| `develop` | Proyecto base + Sprint 1 (HU-001 a HU-004) + Sprint 2 (HU-005 a HU-008) |
+| `develop` | Proyecto base + Sprint 1 (HU-001 a HU-004) + Sprint 2 (HU-005 a HU-008) + Sprint 3 (HU-009 a HU-012) |
 | `STG` | Proyecto base — recibe `develop` al cerrar el sprint |
 | `main` | Proyecto base — recibe `STG` cuando se aprueba la entrega |
 

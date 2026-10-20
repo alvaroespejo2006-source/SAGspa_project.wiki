@@ -12,6 +12,45 @@ Plataforma web para la gestión de un spa de grooming de mascotas: registro de c
 
 ---
 
+## 👥 Equipo y asignaciones — Sprint 3 (Semáforo y mascotas)
+
+Mismo orden de asignación: cada integrante toma la siguiente historia.
+
+| Integrante | Historia de usuario | Rama | Commits | Estado |
+| ---------- | ------------------- | ---- | ------- | ------ |
+| **Alvaro Espejo** | [[HU-009 — Agendar Cita de Grooming\|HU-009-Agendar-Cita-de-Grooming]] | `feature/HU-009-cita-grooming` | 8 | ✅ En `develop` |
+| **Yesid Valencia** | [[HU-010 — Reportar Síntoma Leve\|HU-010-Reportar-Sintoma-Leve]] | `feature/HU-010-reporte-sintoma` | 6 | ✅ En `develop` |
+| **Juan Rodriguez** | [[HU-011 — Emergencia: Veterinarias Cercanas\|HU-011-Emergencia-Veterinarias-Cercanas]] | `feature/HU-011-emergencia` | 6 | ✅ En `develop` |
+| **Duvan Doncel** | [[HU-012 — Registro de Mascota\|HU-012-Registro-de-Mascota]] | `feature/HU-012-registro-mascota` | 5 | ✅ En `develop` |
+
+### Resultado del Sprint 3 en `develop`
+
+| Verificación | Antes del sprint | Después |
+| ------------ | ---------------- | ------- |
+| Tests backend (`pnpm test` en `be/`) | 114 ✅ | **150 ✅** |
+| Tests frontend (`pnpm test` en `fe/`) | 73 ✅ | **98 ✅** |
+| Lint backend y frontend | ✅ | ✅ |
+| Build backend (`tsc`) y frontend (`vite build`) | ✅ | ✅ |
+
+### Bugs encontrados y corregidos — Sprint 3
+
+| HU | Bug |
+| -- | --- |
+| HU-009 | Desde las 7:00 p.m. no se podía agendar para mañana: "mañana" se calculaba en UTC (backend y selector de fecha). |
+| HU-009 | Los errores de validación (422) se mostraban como JSON en **todas** las pantallas. |
+| HU-009 | "Mis citas" mostraba "Servicio" cuando el servicio ya estaba desactivado. |
+| HU-009 | En el semáforo, un error de red se mostraba como "no tienes mascotas registradas". |
+| HU-010 | Se podía enviar un síntoma de solo espacios (se guardaba vacío). |
+| HU-011 | No existía la pantalla "Configurar emergencia": el staff no podía editar los números. |
+| HU-011 | Nada garantizaba que hubiera una clínica 24 horas; sin clave de mapas el cliente veía un mensaje técnico. |
+| HU-012 | Se podía registrar una mascota con nombre de solo espacios; el sexo era texto libre. |
+| HU-010 / HU-012 | Mensajes de validación de zod en inglés ("Expected number, received nan"). |
+
+### ⚠️ Pendiente para el despliegue
+- Cargar en **Configurar emergencia** el teléfono real de una clínica veterinaria 24 horas cercana al local. El sistema no trae uno por defecto.
+
+---
+
 ## 👥 Equipo y asignaciones — Sprint 2 (Autenticación, parte 2)
 
 Mismo orden de asignación que el Sprint 1: cada integrante toma la siguiente historia.
@@ -107,7 +146,12 @@ Mismo orden de asignación que el Sprint 1: cada integrante toma la siguiente hi
 | HU-007 | [[Perfil de Usuario\|HU-007-Perfil-de-Usuario]]             | Media     | Juan Rodriguez | ✅ Terminada |
 | HU-008 | [[Creación de Cuenta de Staff\|HU-008-Creacion-de-Cuenta-de-Staff]] | Media | Duvan Doncel | ✅ Terminada |
 
-> Con HU-008 queda completo el **módulo de autenticación**. Las demás historias (HU-009 a HU-023) se irán agregando a medida que el Scrum Master las asigne.
+| HU-009 | [[Agendar Cita de Grooming\|HU-009-Agendar-Cita-de-Grooming]] | Alta | Alvaro Espejo | ✅ Terminada |
+| HU-010 | [[Reportar Síntoma Leve\|HU-010-Reportar-Sintoma-Leve]]     | Alta      | Yesid Valencia | ✅ Terminada |
+| HU-011 | [[Emergencia: Veterinarias Cercanas\|HU-011-Emergencia-Veterinarias-Cercanas]] | Media | Juan Rodriguez | ✅ Terminada |
+| HU-012 | [[Registro de Mascota\|HU-012-Registro-de-Mascota]]         | Alta      | Duvan Doncel | ✅ Terminada |
+
+> **Avance: 12 de 23 historias.** Faltan HU-013 a HU-023 (sprints 4, 5 y 6).
 
 ---
 

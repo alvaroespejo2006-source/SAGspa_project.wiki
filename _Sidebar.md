@@ -17,3 +17,10 @@
 - [[HU-006 Renovación de Sesión|HU-006-Renovacion-de-Sesion]] · Yesid
 - [[HU-007 Perfil de Usuario|HU-007-Perfil-de-Usuario]] · Juan
 - [[HU-008 Creación de Cuenta de Staff|HU-008-Creacion-de-Cuenta-de-Staff]] · Duvan
+
+**Sprint 3 — Semáforo y mascotas**
+
+- [[HU-009 Agendar Cita de Grooming|HU-009-Agendar-Cita-de-Grooming]] · Alvaro
+- [[HU-010 Reportar Síntoma Leve|HU-010-Reportar-Sintoma-Leve]] · Yesid
+- [[HU-011 Emergencia|HU-011-Emergencia-Veterinarias-Cercanas]] · Juan
+- [[HU-012 Registro de Mascota|HU-012-Registro-de-Mascota]] · Duvan
