@@ -31,3 +31,10 @@
 - [[HU-014 Catálogo de Servicios|HU-014-Catalogo-de-Servicios]] · Yesid
 - [[HU-015 Catálogo de Productos|HU-015-Catalogo-de-Productos]] · Juan
 - [[HU-016 Carrito y Pedido|HU-016-Carrito-y-Pedido]] · Duvan
+
+**Sprint 5 — Panel del staff**
+
+- [[HU-017 Agenda del Día|HU-017-Agenda-del-Dia]] · Alvaro
+- [[HU-018 Revisar Síntomas|HU-018-Revisar-Reportes-de-Sintomas]] · Yesid
+- [[HU-019 Gestión de Pedidos|HU-019-Gestion-de-Pedidos]] · Juan
+- [[HU-020 Gestión de Proveedores|HU-020-Gestion-de-Proveedores]] · Duvan

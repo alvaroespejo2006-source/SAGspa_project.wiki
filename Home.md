@@ -12,6 +12,42 @@ Plataforma web para la gestión de un spa de grooming de mascotas: registro de c
 
 ---
 
+## 👥 Equipo y asignaciones — Sprint 5 (Panel del staff)
+
+Mismo orden de asignación y el mismo flujo del Sprint 4: cada HU se integró a `develop` al terminar.
+
+| Integrante | Historia de usuario | Rama | Commits | Estado |
+| ---------- | ------------------- | ---- | ------- | ------ |
+| **Alvaro Espejo** | [[HU-017 — Agenda del Día\|HU-017-Agenda-del-Dia]] | `feature/HU-017-agenda-citas` | 5 | ✅ En `develop` |
+| **Yesid Valencia** | [[HU-018 — Revisar Reportes de Síntomas\|HU-018-Revisar-Reportes-de-Sintomas]] | `feature/HU-018-revision-sintomas` | 5 | ✅ En `develop` |
+| **Juan Rodriguez** | [[HU-019 — Gestión de Pedidos\|HU-019-Gestion-de-Pedidos]] | `feature/HU-019-gestion-pedidos` | 6 | ✅ En `develop` |
+| **Duvan Doncel** | [[HU-020 — Gestión de Proveedores\|HU-020-Gestion-de-Proveedores]] | `feature/HU-020-gestion-proveedores` | 6 | ✅ En `develop` |
+
+### Resultado del Sprint 5 en `develop`
+
+| Verificación | Antes del sprint | Después |
+| ------------ | ---------------- | ------- |
+| Tests backend (`pnpm test` en `be/`) | 186 ✅ | **213 ✅** |
+| Tests frontend (`pnpm test` en `fe/`) | 113 ✅ | **129 ✅** |
+| Lint backend y frontend | ✅ | ✅ |
+| Build backend (`tsc`) y frontend (`vite build`) | ✅ | ✅ |
+
+### Bugs encontrados y corregidos — Sprint 5
+
+| HU | Bug |
+| -- | --- |
+| HU-019 | **Cancelar un pedido al mismo tiempo devolvía el stock varias veces:** con 20 cancelaciones, el stock quedó en 7 y en 23 en vez de 5. |
+| HU-018 | **Dos respuestas al mismo reporte se pisaban:** con 5 simultáneas se guardaron las 5, cada una encima de la anterior. |
+| HU-017 | Desde las 7:00 p.m., la agenda de "hoy" mostraba las citas de mañana (UTC, igual que HU-009). |
+| HU-018 | Una recomendación de solo espacios dejaba el reporte "revisado" y vacío. |
+| HU-020 | La pantalla del staff **no permitía editar** un proveedor (igual que servicios y productos en el Sprint 4). |
+| HU-019 | Solo se podían ver los pedidos pendientes; la HU pide listar por estado. |
+| HU-020 | `.email()` antes de `.trim()`: un correo con espacios fallaba; el teléfono era texto libre. |
+
+> 🔎 **Cómo verificamos los bugs de concurrencia:** cada prueba se corrió contra el código **anterior** y falló; con el arreglo pasa. Dos pruebas (las 7:30 p.m. de la agenda y las cancelaciones de pedidos) **no** detectaban el bug en su primera versión: la de la agenda tenía las dos citas a la misma hora, y con 5 cancelaciones las transacciones a veces terminaban en orden. Se corrigieron hasta que fallaron con el código viejo.
+
+---
+
 ## 👥 Equipo y asignaciones — Sprint 4 (Catálogos y tienda)
 
 Mismo orden de asignación. En este sprint cada HU se integró a `develop` **apenas terminó** y la siguiente rama salió de ahí, porque HU-015 y HU-016 tocan la misma pantalla de la tienda. Así no hubo conflictos.
@@ -193,7 +229,12 @@ Mismo orden de asignación que el Sprint 1: cada integrante toma la siguiente hi
 | HU-015 | [[Catálogo de Productos\|HU-015-Catalogo-de-Productos]]     | Media     | Juan Rodriguez | ✅ Terminada |
 | HU-016 | [[Carrito y Pedido\|HU-016-Carrito-y-Pedido]]               | Media     | Duvan Doncel | ✅ Terminada |
 
-> **Avance: 16 de 23 historias.** Faltan HU-017 a HU-023 (sprints 5 y 6).
+| HU-017 | [[Agenda del Día\|HU-017-Agenda-del-Dia]]                   | Alta      | Alvaro Espejo | ✅ Terminada |
+| HU-018 | [[Revisar Reportes de Síntomas\|HU-018-Revisar-Reportes-de-Sintomas]] | Alta | Yesid Valencia | ✅ Terminada |
+| HU-019 | [[Gestión de Pedidos\|HU-019-Gestion-de-Pedidos]]           | Media     | Juan Rodriguez | ✅ Terminada |
+| HU-020 | [[Gestión de Proveedores\|HU-020-Gestion-de-Proveedores]]   | Media     | Duvan Doncel | ✅ Terminada |
+
+> **Avance: 20 de 23 historias.** Faltan HU-021 a HU-023 (Sprint 6).
 
 ---
 

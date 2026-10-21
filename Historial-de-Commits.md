@@ -1,9 +1,78 @@
 # 📜 Historial de Commits
 
+- [Sprint 5 — Panel del staff (HU-017 a HU-020)](#️-sprint-5--panel-del-staff)
 - [Sprint 4 — Catálogos y tienda (HU-013 a HU-016)](#️-sprint-4--catálogos-y-tienda)
 - [Sprint 3 — Semáforo y mascotas (HU-009 a HU-012)](#️-sprint-3--semáforo-y-mascotas)
 - [Sprint 2 — Autenticación, parte 2 (HU-005 a HU-008)](#️-sprint-2--autenticación-parte-2)
 - [Sprint 1 — Autenticación (HU-001 a HU-004)](#-historial-de-commits--sprint-1-autenticación)
+
+---
+
+# 🗓️ Sprint 5 — Panel del staff
+
+Parte de `d012efe` (cierre del Sprint 4). Cada HU se integró a `develop` al terminar y la siguiente salió de ahí. Sin conflictos.
+
+## 🌳 Grafo
+
+```text
+*   71a5b59 Merge 'feature/HU-020-gestion-proveedores'  ← Duvan Doncel (6)
+*   27ea899 Merge 'feature/HU-019-gestion-pedidos'      ← Juan Rodriguez (6)
+*   0b5a8ee Merge 'feature/HU-018-revision-sintomas'    ← Yesid Valencia (5)
+*   9fe640a Merge 'feature/HU-017-agenda-citas'         ← Alvaro Espejo (5)
+* d012efe Merge 'feature/HU-016-carrito-pedido'        ← inicio del Sprint 5
+```
+
+## 👤 Alvaro Espejo — HU-017 Agenda del Día
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `0fc20da` | 2026-10-19 21:37 | fix(be): la agenda de "hoy" usa la fecha de Colombia y el mensaje de estado final está en español (HU-017, CA-017.1) | +11 −3 |
+| `3c5add4` | 2026-10-19 21:38 | fix(fe): agenda con la fecha local, botones para cambiar de día, "Atendida" y confirmación al cancelar (HU-017) | +95 −16 |
+| `6056290` | 2026-10-19 21:40 | test(be): pruebas de aceptación de la agenda del día (HU-017) | +141 |
+| `93930e9` | 2026-10-19 21:41 | test(fe): pruebas de la agenda del día del staff (HU-017) | +100 |
+| `9c3a87e` | 2026-10-19 21:41 | docs(HU-017): fecha de Colombia, botones de día, "Atendida" y estados finales | +11 −5 |
+
+## 👤 Yesid Valencia — HU-018 Revisar Reportes de Síntomas
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `8ba672e` | 2026-10-19 21:42 | fix(be): recomendación de solo espacios rechazada y revisión atómica del reporte (HU-018, CA-018.2, CA-018.3) | +24 −9 |
+| `9981718` | 2026-10-19 21:43 | fix(fe): error debajo de cada reporte, mensaje al enviar la recomendación y fecha del reporte (HU-018) | +59 −13 |
+| `6ff5215` | 2026-10-19 21:44 | test(be): pruebas de aceptación de la revisión de síntomas, incluida la revisión simultánea (HU-018) | +129 |
+| `92ff296` | 2026-10-19 21:46 | test(fe): pruebas de la bandeja de reportes de síntomas del staff (HU-018) | +111 |
+| `bf8e323` | 2026-10-19 21:46 | docs(HU-018): recomendación sin espacios, revisión atómica, mensajes y ruta real del endpoint | +11 −5 |
+
+## 👤 Juan Rodriguez — HU-019 Gestión de Pedidos
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `287cf95` | 2026-10-19 21:47 | fix(be): cerrar el pedido de forma atómica para no devolver el stock dos veces (HU-019, CA-019.3) | +19 −11 |
+| `7b04f7c` | 2026-10-19 21:47 | feat(be): listar los pedidos del staff por estado con ?status= (HU-019, CA-019.1) | +24 −6 |
+| `4ec0f5a` | 2026-10-19 21:48 | feat(fe): pedidos del staff por estado, fecha del pedido y confirmación al cancelar (HU-019) | +136 −43 |
+| `145f9ef` | 2026-10-19 21:51 | test(be): pruebas de aceptación de la gestión de pedidos, incluidas cancelaciones simultáneas (HU-019) | +118 |
+| `d65dc74` | 2026-10-19 21:53 | test(fe): pruebas de los pedidos del staff por estado (HU-019) | +87 |
+| `aa8bf3c` | 2026-10-19 21:53 | docs(HU-019): pedidos por estado, cierre atómico, mensajes y ruta real del endpoint | +13 −6 |
+
+## 👤 Duvan Doncel — HU-020 Gestión de Proveedores
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `2fa2a4e` | 2026-10-19 21:55 | fix(be): validaciones del proveedor en español, correo y teléfono normalizados y campos que se pueden borrar (HU-020, CA-020.1, CA-020.2) | +51 −11 |
+| `303656b` | 2026-10-19 21:55 | feat(be): al eliminar un proveedor, la respuesta dice si se borró o se desactivó (HU-020, CA-020.3) | +8 −1 |
+| `396461b` | 2026-10-19 21:56 | feat(fe): editar proveedores, validaciones y confirmación al eliminar (HU-020, CA-020.2) | +146 −33 |
+| `fdcf7e5` | 2026-10-19 21:57 | test(be): pruebas de aceptación de la gestión de proveedores (HU-020) | +129 |
+| `2e15884` | 2026-10-19 21:58 | test(fe): pruebas de crear, editar y eliminar proveedores (HU-020) | +92 |
+| `5dcb984` | 2026-10-19 21:58 | docs(HU-020): edición desde la pantalla, formato de teléfono y correo, campos que se borran y mensaje al eliminar | +11 −4 |
+
+## 📊 Resumen por tipo de commit — Sprint 5
+
+| Tipo | Cantidad | Uso |
+| ---- | -------- | --- |
+| `feat` | 4 | Funcionalidad nueva |
+| `fix` | 6 | Corrección de bugs |
+| `test` | 8 | Pruebas automáticas (4 backend + 4 frontend) |
+| `docs` | 4 | HU y RF |
+| **Total** | **22** | + 4 merges |
 
 ---
 
