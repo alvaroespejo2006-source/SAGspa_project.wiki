@@ -53,9 +53,9 @@ https://github.com/alvaroespejo2006-source/SAGspa_project
 
 | Rama | Estado actual |
 | ---- | ------------- |
-| `develop` | Proyecto base + Sprint 1 (HU-001 a HU-004) + Sprint 2 (HU-005 a HU-008) + Sprint 3 (HU-009 a HU-012) + Sprint 4 (HU-013 a HU-016) + Sprint 5 (HU-017 a HU-020) |
-| `STG` | Proyecto base — recibe `develop` al cerrar el sprint |
-| `main` | Proyecto base — recibe `STG` cuando se aprueba la entrega |
+| `develop` | Proyecto base + Sprint 1 (HU-001 a HU-004) + Sprint 2 (HU-005 a HU-008) + Sprint 3 (HU-009 a HU-012) + Sprint 4 (HU-013 a HU-016) + Sprint 5 (HU-017 a HU-020) + Sprint 6 (HU-021 a HU-023) — **las 23 HU** |
+| `STG` | Las 23 HU — merge `2524bd3` (develop → STG, 2026-10-20) |
+| `main` | Las 23 HU — merge `6d81a12` (STG → main, 2026-10-20). Mismo contenido que `develop`. |
 
 ```bash
 # Primera vez: clonar y trabajar desde develop

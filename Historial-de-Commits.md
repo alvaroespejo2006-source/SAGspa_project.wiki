@@ -1,10 +1,72 @@
 # 📜 Historial de Commits
 
+- [Sprint 6 — Inventario y ventas (HU-021 a HU-023)](#️-sprint-6--inventario-y-ventas)
 - [Sprint 5 — Panel del staff (HU-017 a HU-020)](#️-sprint-5--panel-del-staff)
 - [Sprint 4 — Catálogos y tienda (HU-013 a HU-016)](#️-sprint-4--catálogos-y-tienda)
 - [Sprint 3 — Semáforo y mascotas (HU-009 a HU-012)](#️-sprint-3--semáforo-y-mascotas)
 - [Sprint 2 — Autenticación, parte 2 (HU-005 a HU-008)](#️-sprint-2--autenticación-parte-2)
 - [Sprint 1 — Autenticación (HU-001 a HU-004)](#-historial-de-commits--sprint-1-autenticación)
+
+---
+
+# 🗓️ Sprint 6 — Inventario y ventas
+
+Parte de `71a5b59` (cierre del Sprint 5). Cada HU se integró a `develop` al terminar. Sin conflictos.
+
+## 🌳 Grafo
+
+```text
+*   a658336 Merge 'fix/timeout-tests-frontend'        ← Duvan Doncel (1)
+*   dc37fc7 Merge 'feature/HU-023-venta-manual'       ← Juan Rodriguez (5)
+*   a5c4b28 Merge 'feature/HU-022-reporte-ventas'     ← Yesid Valencia (5)
+*   749e209 Merge 'feature/HU-021-pedidos-proveedor'  ← Alvaro Espejo (5)
+* 71a5b59 Merge 'feature/HU-020-gestion-proveedores' ← inicio del Sprint 6
+```
+
+## 👤 Alvaro Espejo — HU-021 Pedidos a Proveedor
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `0e30ead` | 2026-10-20 21:13 | fix(be): recibir el pedido a proveedor de forma atómica, fecha de Colombia y proveedor activo (HU-021, CA-021.3) | +61 −19 |
+| `b268bdd` | 2026-10-20 21:15 | fix(fe): validar el pedido a proveedor, solo proveedores activos y confirmación al recibir (HU-021) | +117 −28 |
+| `bdde672` | 2026-10-20 21:16 | test(be): pruebas de aceptación de los pedidos a proveedor, incluidas recepciones simultáneas (HU-021) | +135 |
+| `5f7b98f` | 2026-10-20 21:18 | test(fe): pruebas de los pedidos a proveedor del staff (HU-021) | +114 |
+| `cd0ce1f` | 2026-10-20 21:18 | docs(HU-021): recepción atómica, proveedor activo, fecha de Colombia y validaciones | +13 −4 |
+
+## 👤 Yesid Valencia — HU-022 Reporte de Ventas
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `c8ce964` | 2026-10-20 21:19 | fix(be): el reporte de ventas usa los días de Colombia y cuenta cada pedido el día en que se pagó (HU-022, CA-022.1) | +56 −9 |
+| `a126536` | 2026-10-20 21:20 | fix(fe): reporte de ventas con la fecha local, consulta al abrir, rango validado y desglose app/mostrador (HU-022) | +59 −11 |
+| `2c4ad18` | 2026-10-20 21:24 | test(be): pruebas de aceptación del reporte de ventas, incluidos los días de Colombia (HU-022) | +148 |
+| `76f202f` | 2026-10-20 21:25 | test(fe): pruebas del reporte de ventas del staff (HU-022) | +82 |
+| `e02d317` | 2026-10-20 21:25 | docs(HU-022): días de Colombia, pedidos por fecha de pago, desglose app/mostrador y rango validado | +14 −4 |
+
+## 👤 Juan Rodriguez — HU-023 Registro de Venta Manual
+
+| Hash | Fecha | Mensaje | +/− |
+| ---- | ----- | ------- | --- |
+| `5e7ee12` | 2026-10-20 21:26 | fix(be): descontar el stock de forma atómica en la venta de mostrador y nombrar el producto (HU-023, CA-023.3) | +48 −17 |
+| `35ca8d0` | 2026-10-20 21:27 | fix(fe): venta de mostrador con mensaje de total y comprador, aviso de búsqueda y stock recargado si algo se agotó (HU-023) | +86 −21 |
+| `c9835ac` | 2026-10-20 21:29 | test(be): pruebas de aceptación de la venta de mostrador, incluidas ventas simultáneas (HU-023) | +142 |
+| `85d89ea` | 2026-10-20 21:31 | test(fe): pruebas de la venta de mostrador (HU-023) | +119 |
+| `f0b1928` | 2026-10-20 21:31 | docs(HU-023): descuento atómico del stock, mensajes de producto agotado y comprador opcional | +11 −3 |
+
+## 🧹 Duvan Doncel — `fix/timeout-tests-frontend`
+
+| Hash | Fecha | Mensaje |
+| ---- | ----- | ------- |
+| `255ff8a` | 2026-10-20 21:37 | fix(fe): tiempo máximo de 15 s por test, igual que el backend |
+
+## 📊 Resumen por tipo de commit — Sprint 6
+
+| Tipo | Cantidad | Uso |
+| ---- | -------- | --- |
+| `fix` | 7 | Corrección de bugs (incluye el de tiempos de test) |
+| `test` | 6 | Pruebas automáticas (3 backend + 3 frontend) |
+| `docs` | 3 | HU y RF |
+| **Total** | **16** | + 4 merges |
 
 ---
 

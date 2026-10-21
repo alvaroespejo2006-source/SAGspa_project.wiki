@@ -12,6 +12,50 @@ Plataforma web para la gestión de un spa de grooming de mascotas: registro de c
 
 ---
 
+## 🏁 Estado del proyecto — las 23 historias terminadas
+
+| Sprint | Historias | Tests backend | Tests frontend |
+| ------ | --------- | ------------- | -------------- |
+| Inicio | Proyecto base | 56 | 28 |
+| 1 — Autenticación | HU-001 a HU-004 | 80 | 52 |
+| 2 — Autenticación, parte 2 | HU-005 a HU-008 | 114 | 73 |
+| 3 — Semáforo y mascotas | HU-009 a HU-012 | 150 | 98 |
+| 4 — Catálogos y tienda | HU-013 a HU-016 | 186 | 113 |
+| 5 — Panel del staff | HU-017 a HU-020 | 213 | 129 |
+| 6 — Inventario y ventas | HU-021 a HU-023 | **235** | **140** |
+
+### ⚠️ Pendientes antes de entregar
+- ✅ `develop → STG → main` ya promovido (merges `2524bd3` y `6d81a12`, aprobados por el Scrum Master). `main` tiene las 23 HU.
+- Cargar en **Configurar emergencia** el teléfono real de una clínica veterinaria 24 horas (HU-011).
+- Revisión de PR por otro integrante: ninguna HU tiene todavía un PR revisado en GitHub.
+- Límite conocido: al renovar la sesión, el refresh token anterior sigue siendo válido hasta que expira (HU-006).
+
+---
+
+## 👥 Equipo y asignaciones — Sprint 6 (Inventario y ventas)
+
+Último sprint. Quedaban 3 historias: Alvaro, Yesid y Juan tomaron una cada uno, y Duvan (Scrum Master) se encargó de la integración y de la rama `fix/timeout-tests-frontend`.
+
+| Integrante | Historia de usuario | Rama | Commits | Estado |
+| ---------- | ------------------- | ---- | ------- | ------ |
+| **Alvaro Espejo** | [[HU-021 — Pedidos a Proveedor\|HU-021-Pedidos-a-Proveedor]] | `feature/HU-021-pedidos-proveedor` | 5 | ✅ En `develop` |
+| **Yesid Valencia** | [[HU-022 — Reporte de Ventas\|HU-022-Reporte-de-Ventas]] | `feature/HU-022-reporte-ventas` | 5 | ✅ En `develop` |
+| **Juan Rodriguez** | [[HU-023 — Registro de Venta Manual\|HU-023-Registro-de-Venta-Manual]] | `feature/HU-023-venta-manual` | 5 | ✅ En `develop` |
+| **Duvan Doncel** | Integración y estabilidad de pruebas | `fix/timeout-tests-frontend` | 1 | ✅ En `develop` |
+
+### Bugs encontrados y corregidos — Sprint 6
+
+| HU | Bug |
+| -- | --- |
+| HU-021 | **Recibir un pedido a proveedor al mismo tiempo sumaba el stock varias veces:** 3 de 20 recepciones se aplicaron. |
+| HU-023 | **Ventas de mostrador simultáneas podían dejar el stock negativo:** 2 de 20 se registraron por la última unidad. |
+| HU-022 | El reporte cortaba los días en UTC: lo vendido después de las 7 p.m. caía en el día (o el mes) siguiente. |
+| HU-022 | Los pedidos se contaban el día en que se hicieron y no el día en que se pagaron. |
+| HU-021 | La fecha de recepción usaba el día UTC; las filas incompletas del pedido se descartaban en silencio. |
+| Pruebas | Una prueba del frontend fallaba por tiempo con la máquina ocupada (`fix/timeout-tests-frontend`). |
+
+---
+
 ## 👥 Equipo y asignaciones — Sprint 5 (Panel del staff)
 
 Mismo orden de asignación y el mismo flujo del Sprint 4: cada HU se integró a `develop` al terminar.
@@ -234,7 +278,11 @@ Mismo orden de asignación que el Sprint 1: cada integrante toma la siguiente hi
 | HU-019 | [[Gestión de Pedidos\|HU-019-Gestion-de-Pedidos]]           | Media     | Juan Rodriguez | ✅ Terminada |
 | HU-020 | [[Gestión de Proveedores\|HU-020-Gestion-de-Proveedores]]   | Media     | Duvan Doncel | ✅ Terminada |
 
-> **Avance: 20 de 23 historias.** Faltan HU-021 a HU-023 (Sprint 6).
+| HU-021 | [[Pedidos a Proveedor\|HU-021-Pedidos-a-Proveedor]]         | Media     | Alvaro Espejo | ✅ Terminada |
+| HU-022 | [[Reporte de Ventas\|HU-022-Reporte-de-Ventas]]             | Media     | Yesid Valencia | ✅ Terminada |
+| HU-023 | [[Registro de Venta Manual\|HU-023-Registro-de-Venta-Manual]] | Media   | Juan Rodriguez | ✅ Terminada |
+
+> ✅ **Avance: 23 de 23 historias terminadas.**
 
 ---
 

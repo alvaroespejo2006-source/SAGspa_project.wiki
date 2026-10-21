@@ -38,3 +38,9 @@
 - [[HU-018 Revisar Síntomas|HU-018-Revisar-Reportes-de-Sintomas]] · Yesid
 - [[HU-019 Gestión de Pedidos|HU-019-Gestion-de-Pedidos]] · Juan
 - [[HU-020 Gestión de Proveedores|HU-020-Gestion-de-Proveedores]] · Duvan
+
+**Sprint 6 — Inventario y ventas**
+
+- [[HU-021 Pedidos a Proveedor|HU-021-Pedidos-a-Proveedor]] · Alvaro
+- [[HU-022 Reporte de Ventas|HU-022-Reporte-de-Ventas]] · Yesid
+- [[HU-023 Venta Manual|HU-023-Registro-de-Venta-Manual]] · Juan
